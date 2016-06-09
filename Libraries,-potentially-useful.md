@@ -10,3 +10,6 @@
 
 * ORM stuff
 * https://www.sitepoint.com/5-best-android-orms/
+
+* Spring for Android
+* http://projects.spring.io/spring-android/
